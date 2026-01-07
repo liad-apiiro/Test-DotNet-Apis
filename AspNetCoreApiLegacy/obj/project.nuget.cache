@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "fmZ1d0EUe9g=",
+  "success": true,
+  "projectFilePath": "/Users/liaddavidson/Dev/TestingRepos/Test-DotNet-Apis/AspNetCoreApiLegacy/AspNetCoreApiLegacy.csproj",
+  "expectedPackageFiles": [
+    "/Users/liaddavidson/.nuget/packages/microsoft.aspnetcore.openapi/9.0.11/microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "/Users/liaddavidson/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

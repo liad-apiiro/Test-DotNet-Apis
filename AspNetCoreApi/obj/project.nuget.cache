@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "XCxebPGtlwA=",
+  "success": true,
+  "projectFilePath": "/Users/liaddavidson/Dev/TestingRepos/Test-DotNet-Apis/AspNetCoreApi/AspNetCoreApi.csproj",
+  "expectedPackageFiles": [
+    "/Users/liaddavidson/.nuget/packages/microsoft.aspnetcore.openapi/10.0.1/microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "/Users/liaddavidson/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
