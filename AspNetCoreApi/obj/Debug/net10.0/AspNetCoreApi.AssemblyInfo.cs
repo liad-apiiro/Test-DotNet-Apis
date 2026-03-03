@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AspNetCoreApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7a510ea93e2a3043af2591060fbed2a8bf17d88")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+930ebb388ecd8581002051f9dca6a5f1d29606cd")]
 [assembly: System.Reflection.AssemblyProductAttribute("AspNetCoreApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AspNetCoreApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
